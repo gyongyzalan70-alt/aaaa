@@ -1,0 +1,106 @@
+/* Alapbeállítások */
+body {
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* FŐ GRID */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "nav"
+        "section2"
+        "footer";
+    gap: 10px;
+}
+
+/* FEJLÉC */
+header {
+    grid-area: header;
+    background-color: lightblue;
+    border: 2px darkblue solid;
+    border-radius: 5px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+/* NAVIGÁCIÓ */
+nav {
+    grid-area: nav;
+    background-color: lightblue;
+    border: 2px darkblue solid;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+li {
+    display: inline;
+    padding: 2vw;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 10px;
+}
+
+a:hover {
+    background-color: coral;
+    border-radius: 5px;
+}
+
+/* GALÉRIA */
+#section2 {
+    grid-area: section2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "kep1 kep2 kep3"
+        "kep4 kep5 kep6"
+        "kep7 kep8 kep9";
+    gap: 10px;
+    border: 2px darkblue solid;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* KÉPHELYEK */
+#kep1 { grid-area: kep1; }
+#kep2 { grid-area: kep2; }
+#kep3 { grid-area: kep3; }
+#kep4 { grid-area: kep4; }
+#kep5 { grid-area: kep5; }
+#kep6 { grid-area: kep6; }
+#kep7 { grid-area: kep7; }
+#kep8 { grid-area: kep8; }
+#kep9 { grid-area: kep9; }
+
+/* KÉPEK */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 10px;
+}
